@@ -1,0 +1,1 @@
+export const apiUrl='https://ide-fdeffaabcbfbdcedcdcafddeceefcfdc.premiumproject.examly.io/proxy/8080';
